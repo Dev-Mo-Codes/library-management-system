@@ -1,0 +1,16 @@
+[
+    {
+        "title": "Book For Test 1",
+        "author": "Ali Ghafoori",
+        "isbn": 1231231231231,
+        "publish_year": 2026,
+        "available": true
+    },
+    {
+        "title": "Oldest Book Test",
+        "author": "God",
+        "isbn": 1990199019901,
+        "publish_year": 1990,
+        "available": true
+    }
+]
